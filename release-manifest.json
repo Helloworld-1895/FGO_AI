@@ -1,17 +1,17 @@
 {
-    "version":  "1.1.20",
-    "variant":  "CPU",
-    "entry_point":  "FGO_AI.exe",
-    "archive_url":  "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.20/FGO_AI-v1.1.20-Windows-CPU.zip",
-    "archive_sha256":  "1094caf4753d46af34f3b929af72abda6e04ab97d8255e83fecbff5485a93a12",
-    "required_files":  [
-                           {
-                               "path":  "FGO_AI.exe",
-                               "sha256":  "dbcbeeb0bdf41549540a407d58908decb0387400fc5ca324de44f2c1081773a6"
-                           },
-                           {
-                               "path":  "profiles\\fgo_cn_1600x900.yaml",
-                               "sha256":  "639e3bd6c54ea68116cda9025fc3e667b3e3e0eadcb5b3389c2b8fe05101e972"
-                           }
-                       ]
+    "version": "1.1.21",
+    "variant": "CPU",
+    "entry_point": "FGO_AI.exe",
+    "archive_url": "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.21/FGO_AI-v1.1.21-Windows-CPU.zip",
+    "archive_sha256": "a2508be0e444d7f115769f80cfa7e5f90f00d1486421f235c0bd9e9bb81a7ee0",
+    "required_files": [
+        {
+            "path": "FGO_AI.exe",
+            "sha256": "31538eff05e38456a41e9ec6bc310125fddcdbca7fc94843682c76d1410cbd5b"
+        },
+        {
+            "path": "profiles\\fgo_cn_1600x900.yaml",
+            "sha256": "bbe10b65194ad4bc47e880a276ce2854878516e5bcd0170e159b9fa118b91392"
+        }
+    ]
 }
