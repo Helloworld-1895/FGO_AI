@@ -1,17 +1,17 @@
-{
-    "version": "1.1.21",
-    "variant": "CUDA",
-    "entry_point": "FGO_AI.exe",
-    "archive_url": "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.21/FGO_AI-v1.1.21-Windows-CUDA.zip",
-    "archive_sha256": "e3d71791d61a118bbc51cb9b2164eea21e438c5f4a010874fd684a7634fd1657",
-    "required_files": [
-        {
-            "path": "FGO_AI.exe",
-            "sha256": "261e8957b90b708b7611e526ce4b7b8fbaca8ed86b3fe1a84a0a29c54273554d"
-        },
-        {
-            "path": "profiles\\fgo_cn_1600x900.yaml",
-            "sha256": "d267b6c6b6cc3537c91abbc34b4bb61dc2b5336093fef3f0f0971bf5d9593bea"
-        }
-    ]
+﻿{
+    "version":  "1.1.22",
+    "variant":  "CUDA",
+    "entry_point":  "FGO_AI.exe",
+    "archive_url":  "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.22/FGO_AI-v1.1.22-Windows-CUDA.zip",
+    "archive_sha256":  "06d5df7e7888df534287f439c3522f8c2e4d98023d5339cc07be928c6a0f4075",
+    "required_files":  [
+                           {
+                               "path":  "FGO_AI.exe",
+                               "sha256":  "a25c43f8afbe6ad5c7553a4f47c973abbf60e65e011fbc6e628326d84ec145a2"
+                           },
+                           {
+                               "path":  "profiles\\fgo_cn_1600x900.yaml",
+                               "sha256":  "d267b6c6b6cc3537c91abbc34b4bb61dc2b5336093fef3f0f0971bf5d9593bea"
+                           }
+                       ]
 }
