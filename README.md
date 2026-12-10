@@ -2,7 +2,7 @@
 
 Windows x64、Apple Silicon Mac 和 Android（arm64-v8a，需 Shizuku）上运行的《命运-冠位指定》屏幕自动化工具。
 
-当前版本：**1.1.24**。本版新增通用外部智能体接管（Agent CLI JSON 桥接、零依赖 MCP stdio 服务、`AGENT_GUIDE.md` 及控制面板快捷开关与配置复制），支持提示词去重、960px 视觉缩放与 `quota_mode` 预设，并优化自由关卡 SIN 地图识别、章节滚动预算、战后点击容忍度及模型字段保护。详见 [v1.1.24 发布说明](docs/RELEASE_NOTES_v1.1.24.md)。
+当前版本：**1.1.25**。本版优化外部智能体接管（新增 `reply-and-wait` 单步循环、实时看图与截图实时清理、UTF-8 stdio 与编译版指南隔离），并扩展控制面板 MCP 配置格式（新增豆包/Cherry 表单与 OpenClaw JSON，共五种格式）。详见 [v1.1.25 发布说明](docs/RELEASE_NOTES_v1.1.25.md)。
 
 程序通过 ADB 获取模拟器画面，使用 OpenCV 模板匹配、OCR 和可选的模型服务识别界面，再按照本地规则执行受保护的点击与滑动操作。它不读取游戏进程内存、不注入游戏进程，也不修改游戏文件。
 
@@ -38,17 +38,17 @@ Windows x64、Apple Silicon Mac 和 Android（arm64-v8a，需 Shizuku）上运�
 
 当前发布包（按系统和硬件选择）：
 
-- [FGO_AI-v1.1.24-Windows-CPU.zip](https://github.com/Helloworld-1895/FGO_AI/releases/tag/v1.1.24)
-- [FGO_AI-v1.1.24-Windows-CUDA.zip](https://github.com/Helloworld-1895/FGO_AI/releases/tag/v1.1.24)：内置 CUDA OpenCV 和模板匹配所需运行库，体积较大，需要兼容的 NVIDIA 显卡与驱动
-- [FGO_AI-v1.1.24-macOS-arm64.zip](https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.24/FGO_AI-v1.1.24-macOS-arm64.zip)：适用于 macOS 15 或更新版本和 Apple M 系列芯片。自带 ARM64 运行时和官方 Android Platform Tools（ADB），默认使用原生 CPU 做模板匹配与 OCR，可按指南试用 Core ML；无需另装 Homebrew 或 Python。
-- Android 正式包 `FGO_AI-v1.1.24-Android-release.apk`（Android 8.0 及以上、arm64-v8a，需要 Shizuku）：正式包只使用远程 AI 接口，不提供本地 GGUF 离线推理；安装包与 SHA-256 随同一 Release 提供。
+- [FGO_AI-v1.1.25-Windows-CPU.zip](https://github.com/Helloworld-1895/FGO_AI/releases/tag/v1.1.25)
+- [FGO_AI-v1.1.25-Windows-CUDA.zip](https://github.com/Helloworld-1895/FGO_AI/releases/tag/v1.1.25)：内置 CUDA OpenCV 和模板匹配所需运行库，体积较大，需要兼容的 NVIDIA 显卡与驱动
+- [FGO_AI-v1.1.25-macOS-arm64.zip](https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.25/FGO_AI-v1.1.25-macOS-arm64.zip)：适用于 macOS 15 或更新版本和 Apple M 系列芯片。自带 ARM64 运行时和官方 Android Platform Tools（ADB），默认使用原生 CPU 做模板匹配与 OCR，可按指南试用 Core ML；无需另装 Homebrew 或 Python。
+- Android 正式包 `FGO_AI-v1.1.25-Android-release.apk`（Android 8.0 及以上、arm64-v8a，需要 Shizuku）：正式包只使用远程 AI 接口，不提供本地 GGUF 离线推理；安装包与 SHA-256 随同一 Release 提供。
 - 每个 ZIP 与 APK 对应的 SHA-256 校验文件。后续版本在同一个 Release 同时提供 Windows CPU、Windows CUDA、macOS arm64 三个包，Android 包按需附带。
 - 仓库中的 [release-manifest.json](release-manifest.json)
 
 下载后完整解压到可写目录，打开总文件夹，先阅读 Word 指南，再进入 `FGO_AI/` 启动软件：Windows 双击 `启动FGO_AI.bat`，Mac 双击 `启动FGO_AI.command`。不要直接在 ZIP 内运行，也不要使用未通过 SHA-256 校验的旧副本。
 
 ```text
-FGO_AI-v1.1.24-Windows-CPU/（CUDA 包对应 Windows-CUDA）
+FGO_AI-v1.1.25-Windows-CPU/（CUDA 包对应 Windows-CUDA）
 ├─ FGO_AI操作指南.docx
 └─ FGO_AI/
    ├─ 启动FGO_AI.bat
@@ -63,7 +63,7 @@ FGO_AI-v1.1.24-Windows-CPU/（CUDA 包对应 Windows-CUDA）
 
 1. 安装并启动 MuMu Windows 版，在模拟器中打开游戏。
 2. 将发布包完整解压到普通目录，例如 `D:\FGO_AI`。
-3. 打开解压得到的 `FGO_AI-v1.1.24-Windows-CPU/`（或 CUDA），再进入 `FGO_AI/`，双击 `启动FGO_AI.bat`。
+3. 打开解压得到的 `FGO_AI-v1.1.25-Windows-CPU/`（或 CUDA），再进入 `FGO_AI/`，双击 `启动FGO_AI.bat`。
 4. 在控制面板中连接 MuMu，确认游戏画面为 `1600x900`。
 5. 先使用观察或低风险流程确认识别结果，再开启自动推进。
 
