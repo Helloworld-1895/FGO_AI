@@ -3,15 +3,15 @@
     "variant":  "CUDA",
     "entry_point":  "FGO_AI.exe",
     "archive_url":  "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.1.26/FGO_AI-v1.1.26-Windows-CUDA.zip",
-    "archive_sha256":  "dd8da8ede3c15876583fa0f7d0f2cb87d2f751f8ca7d89fe006260e5e8907991",
+    "archive_sha256":  "6fa8614930185e3c1a1c0f9685aa9690679838a51d542c388c63012a9c28f76e",
     "required_files":  [
                            {
                                "path":  "FGO_AI.exe",
-                               "sha256":  "415a44769b325110cdcd202020504dd482812dbfb74051bddbb1aed9c2920634"
+                               "sha256":  "8071cd1719383d61b19ea2d56ad0f760ebec42ab2c8e81e705715581b8666596"
                            },
                            {
                                "path":  "profiles\\fgo_cn_1600x900.yaml",
-                               "sha256":  "5a8bbcd89f97a18011ceedbd62c9fe2d79a5333bbb76eddd80c82986c714845c"
+                               "sha256":  "943d4bded7f0b9bed7af0ce43385433b21ca27d314732b6c4c9fb6f8f8ce1da2"
                            }
                        ]
 }
