@@ -3,6 +3,7 @@ setlocal
 cd /d "%~dp0"
 if /i "%~1"=="--self-test" goto self_test
 if /i "%~1"=="--self-test-cuda" goto self_test
+if /i "%~1"=="--self-test-gui" goto self_test
 wscript.exe "%~dp0launcher_hidden.vbs" %*
 exit /b 0
 

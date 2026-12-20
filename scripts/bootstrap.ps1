@@ -45,7 +45,7 @@ function Test-LocalApp {
 
 function Invoke-App {
     param([string[]]$Arguments)
-    if (($Arguments -contains '--self-test') -or ($Arguments -contains '--self-test-cuda')) {
+    if (($Arguments -contains '--self-test') -or ($Arguments -contains '--self-test-cuda') -or ($Arguments -contains '--self-test-gui')) {
         Push-Location -LiteralPath $AppRoot
         try {
             & $EntryPoint @Arguments | Out-Host
