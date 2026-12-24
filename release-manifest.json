@@ -1,17 +1,17 @@
 ﻿{
-    "version":  "1.2.1",
+    "version":  "1.2.2",
     "variant":  "CPU",
     "entry_point":  "FGO_AI.exe",
-    "archive_url":  "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.2.1/FGO_AI-v1.2.1-Windows-CPU.zip",
-    "archive_sha256":  "2607e4c4a7c8137bc0175b53635e1b5bd5723765f772650d42470ffcf4d030b1",
+    "archive_url":  "https://github.com/Helloworld-1895/FGO_AI/releases/download/v1.2.2/FGO_AI-v1.2.2-Windows-CPU.zip",
+    "archive_sha256":  "d0bd561b81f976145e77dfd76848e8b597ceb92842393b1d461927468aef907d",
     "required_files":  [
                            {
                                "path":  "FGO_AI.exe",
-                               "sha256":  "01e3790435c951d886266d77aad76c7c32a6f135da8e2847450329f0c396ce6b"
+                               "sha256":  "5217f1b2d3331de2da7c91333b902d2166076c8986b6249fc4c78706378238fc"
                            },
                            {
                                "path":  "profiles\\fgo_cn_1600x900.yaml",
-                               "sha256":  "c7172837335ed61a1cd897441bbafe73724fc8a7b482ef7808e59f10d71e42a2"
+                               "sha256":  "4ce122f12d79b7ea5f1520490a613e1db4222bdcb8520f0ad5c8ab934b33d51e"
                            }
                        ]
 }
